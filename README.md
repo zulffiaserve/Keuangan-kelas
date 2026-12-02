@@ -77,3 +77,5 @@ Setelah menjalankan `php artisan migrate`, bendahara dapat membuka kartu kelas d
 ## Program tabungan
 
 Bendahara dapat membuka **Program tabungan** dari sidebar untuk menambah, mengubah nama dan target, menonaktifkan, atau menghapus program. Program aktif otomatis tersedia sebagai tujuan pada form transaksi dan pembayaran mandiri. Jika target total dikosongkan, nilainya dihitung dari target per mahasiswa dikalikan jumlah mahasiswa aktif saat disimpan. Dashboard, progres, dan daftar tunggakan mengikuti program yang dipilih. Transaksi lama dengan sumber tabungan akan ditautkan ke program kelas saat migrasi; saat program dihapus, riwayat transaksi dan tagihan tetap tersimpan tanpa tautan ke program tersebut.
+# Keuangan-kelas
+Website manajemen keuangan kelas berbasis Laravel
